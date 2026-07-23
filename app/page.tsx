@@ -14,7 +14,7 @@ export default function Page() {
         <div>
           {title}
           <p className="font-mono text-xs text-muted-foreground">
-            (Press <kbd>d</kbd> to toggle dark mode)
+            오늘 할 일도 가볍게 시작해봐요 (다크 모드는 <kbd>d</kbd>)
           </p>
         </div>
         <TodoList />
