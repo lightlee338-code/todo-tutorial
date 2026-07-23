@@ -7,6 +7,17 @@
 - 강의 본문: https://docs.claude-hunt.com
 - 수강생 결과물 공유: https://claude-hunt.com
 
+## 주요 기능
+
+- Todo 추가 · 완료 처리 · 삭제
+- 우선순위 지정 (높음 / 보통 / 낮음)
+- 마감일 설정 및 마감일순 정렬
+- 카테고리 태그 (업무 / 개인 / 쇼핑) 및 카테고리별 필터
+- 제목 검색
+- 전체 / 진행중 / 완료 상태 필터링
+- 이름순 · 생성일순 · 마감일순 정렬
+- localStorage 기반 데이터 저장 (별도 서버·DB 불필요)
+
 ## 기술 스택
 
 - Next.js 16 (App Router, Turbopack)
